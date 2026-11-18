@@ -1,0 +1,57 @@
+
+--- Line 1: int main ( ) {  ---
+  int : Keyword
+  main : Keyword
+  ( : Punctuation
+  ) : Punctuation
+  { : Punctuation
+Total tokens in Line 1: 5
+
+--- Line 2: 	int x ;  ---
+  int : Keyword
+  x : Identifier
+  ; : Punctuation
+Total tokens in Line 2: 3
+
+--- Line 3: 	x = 10 ; ---
+  x : Identifier
+  = : Operator
+  10 : Numeric Constant
+  ; : Punctuation
+Total tokens in Line 3: 4
+
+--- Line 4: 	int z = 3 ; ---
+  int : Keyword
+  z : Identifier
+  = : Operator
+  3 : Numeric Constant
+  ; : Punctuation
+Total tokens in Line 4: 5
+
+--- Line 5: 	float y = 2.5 ;  ---
+  float : Keyword
+  y : Identifier
+  = : Operator
+  2.5 : Numeric Constant
+  ; : Punctuation
+Total tokens in Line 5: 5
+
+--- Line 6: 	cout << "Hello world" ;  ---
+  cout : Identifier
+  << : Operator
+  "Hello world" : String/Char Literal
+  ; : Punctuation
+Total tokens in Line 6: 4
+
+--- Line 7: 	return 0 ;  ---
+  return : Keyword
+  0 : Numeric Constant
+  ; : Punctuation
+Total tokens in Line 7: 3
+
+--- Line 8: } ---
+  } : Punctuation
+Total tokens in Line 8: 1
+
+--- Line 9: 	 ---
+Total tokens in Line 9: 0

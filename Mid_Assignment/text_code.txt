@@ -1,0 +1,9 @@
+int main ( ) { 
+	int x ; 
+	x = 10 ;
+	int z = 3 ;
+	float y = 2.5 ; 
+	cout << "Hello world" ; 
+	return 0 ; 
+}
+	
